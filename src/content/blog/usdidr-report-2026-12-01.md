@@ -1,6 +1,6 @@
 ---
-title: 'USDIDR Daily Report — 1 Desember 2026: Rupiah Menutup November Tertekan'
-description: 'Rupiah ditutup di Rp18.394 per dolar AS, sementara pasar menanti inflasi November dan mencermati dolar global.'
+title: "USDIDR Daily Report — 1 Desember 2026: Rupiah Menutup November Tertekan"
+description: "Rupiah ditutup di Rp18.394 per dolar AS, sementara pasar menanti inflasi November dan mencermati dolar global."
 pubDate: 2026-12-01T01:15:00Z
 tags: ['USDIDR', 'Forex', 'Ekonomi', 'Rupiah']
 ---
